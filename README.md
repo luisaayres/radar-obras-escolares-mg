@@ -167,4 +167,4 @@ Os números podem mudar um pouco a cada execução, porque o cadastro do Obrasgo
 
 **Luísa Barros Ayres Medrado**, engenheira civil e analista de dados.
 
-[LinkedIn](COLE_AQUI_O_LINK_DO_SEU_LINKEDIN)
+[LinkedIn](www.linkedin.com/in/luisaayres)
