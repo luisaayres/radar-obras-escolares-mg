@@ -151,9 +151,3 @@ radar-obras-escolares-mg/
 ├── imagens/        → prints do dashboard
 └── apresentacao/   → apresentação final em PDF
 ```
-
-## Autora
-
-**Luísa Barros Ayres Medrado**, engenheira civil e analista de dados.
-
-[LinkedIn](www.linkedin.com/in/luisaayres)
