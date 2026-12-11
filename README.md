@@ -152,17 +152,6 @@ radar-obras-escolares-mg/
 └── apresentacao/   → apresentação final em PDF
 ```
 
-## Como reproduzir
-
-1. Abra o notebook da pasta `notebook/` no Google Colab.
-2. Execute as células em ordem: **Ambiente de execução → Executar tudo**.
-3. O notebook baixa os dados atualizados da API do Obrasgov.br e gera o arquivo `radar_obras_escolares_mg.csv`.
-4. Abra o arquivo da pasta `dashboard/` no Power BI Desktop e atualize a fonte de dados para o novo CSV.
-
-Os números podem mudar um pouco a cada execução, porque o cadastro do Obrasgov.br é atualizado continuamente.
-
----
-
 ## Autora
 
 **Luísa Barros Ayres Medrado**, engenheira civil e analista de dados.
