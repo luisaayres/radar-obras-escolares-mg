@@ -2,8 +2,6 @@
 
 Projeto de análise de dados que usa dados públicos do **Obrasgov.br** para dar a cada obra ativa de escola ou creche em Minas Gerais uma **nota de risco de 0 a 100**. O objetivo é ajudar gestores públicos e órgãos de controle a decidir **qual obra acompanhar primeiro, antes que ela pare**.
 
-![Página Radar do dashboard](imagens/dashboard_radar.png)
-
 ---
 
 ## O problema
