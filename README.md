@@ -8,7 +8,7 @@ Projeto de análise de dados que usa dados públicos do **Obrasgov.br** para dar
 
 ## O problema
 
-Segundo o Painel de Obras Paralisadas do TCU (dados até abril de 2025), **11.469 obras federais estavam paralisadas no Brasil**, cerca de **70% delas em educação e saúde**. Em Minas Gerais, **290 obras federais de educação** estavam paralisadas.
+Segundo o Painel de Obras Paralisadas do TCU (dados até abril de 2025), **11.469 obras federais estavam paralisadas no Brasil**, cerca de **70% delas em educação e saúde**. Em Minas Gerais, **285 obras federais de educação** estavam paralisadas.
 
 Quem acompanha essas obras, como prefeituras, secretarias e tribunais de contas, costuma ter equipes pequenas e informações espalhadas. Por isso, muitas vezes só age quando a obra **já parou**.
 
@@ -46,6 +46,8 @@ O projeto também faz uma **auditoria da qualidade dos dados oficiais**, mostran
 | Ainda ativas (sem as concluídas e canceladas) | 150 |
 | **Amostra analisada** | **100** |
 
+A coleta foi parcial: 5.400 das 15.444 obras de MG (35%), porque a API parou de responder. Os resultados valem para a amostra, não para todo o estado.
+
 A amostra inclui **todas** as obras em execução (66) e paralisadas (5), mais **29 obras cadastradas** sorteadas entre 79.
 
 ### Score de risco (0 a 100)
@@ -81,7 +83,7 @@ Na amostra de 100 obras ativas:
 - **14 das 29 obras cadastradas** ainda nem começaram e **já deveriam estar prontas**.
 - **Nenhuma obra em execução** ficou em risco alto: o risco se concentra em obras **paradas** ou que **não começaram**.
 - Nas obras com prazo vencido, o **atraso médio é de 2,5 anos**.
-- **71 obras têm entrega prevista entre 2026 e 2028** (58 delas em execução): é o grupo a acompanhar de perto nos próximos anos.
+- **71 obras têm entrega prevista entre 2026 e 2028** (58 delas em execução): 18 já venceram e 53 ainda estão no prazo.
 
 ---
 
@@ -116,13 +118,13 @@ As quatro obras com maior score (80) são **obras paralisadas do PAC 2** em **Un
 
 **Ações recomendadas**
 - Verificar em campo as obras paralisadas e as que não começaram após o prazo.
-- Acompanhar mês a mês as 71 obras com entrega prevista entre 2026 e 2028.
+- Acompanhar mês a mês as 53 obras com entrega prevista até 2028 que ainda estão no prazo.
 - Cobrar a atualização do cadastro: datas reais, valores e localização.
 
 **Evolução do projeto**
 - Refinar os pesos do score para obras em execução com atraso longo.
 - Validar o score com o histórico: as obras de maior risco são as que mais param?
-- Ampliar a análise para as 525 obras de MG e, depois, para outros estados.
+- Ampliar a coleta para as 15.444 obras de MG e, depois, para outros estados.
 - Incluir custo com o índice SINAPI e execução física, quando os dados permitirem.
 - Automatizar a atualização dos dados.
 
