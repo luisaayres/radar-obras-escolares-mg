@@ -73,8 +73,6 @@ O score é **um índice de priorização baseado em regras**, não um modelo est
 
 ## Resultados
 
-![Página Análise do dashboard](imagens/dashboard_analise.png)
-
 Na amostra de 100 obras ativas:
 
 - **11 obras em risco alto** e **21 em risco médio**: 1 em cada 3 obras pede atenção.
